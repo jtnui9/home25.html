@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+}
+  table {
+        border-collapse: collapse;
+        width: 1000px;
+        margin: 20px auto;
+    }
+    th, td {
+        border: 2px solid #666;
+        padding: 10px;
+        font-size: 22px;
+    }
+    th {
+        background: #f2f2f2;
+        font-weight: bold;
+        text-align: center;
+    }
+    .day {
+        width: 180px;
+    }
+    .time {
+        width: 180px;
+        text-align: center;
+    }
+    .topic {
+        width: 500px;
+    }
